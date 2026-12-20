@@ -23,6 +23,6 @@ Get the latest APK from the [Releases](https://github.com/muhammadazeem77111/Xet
 
 ## Services by XETO
 
-Online Tutoring · AI Tools Mastery · Python Course · Digital Marketing · Social Media Marketing · Android App Development · Website Development
+Online Tutoring · AI Tools Mastery · Python Course · Digital Marketing · Social Media Marketing · AI-Assisted Android App Development · AI-Assisted Website Development
 
 *Educate. Innovate. Excel.*
